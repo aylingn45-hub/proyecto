@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<body style="display: flex; flex-direction:column; align-items:center; justify-content:center;padding:20px; gap:20px">
+
+    <h2>Calculadora</h2>
+
+    <input type="number" id="numero1" placeholder="Numero 1">
+    <input type="number" id="numero2" placeholder="Numero 2">
+     <h3 id="resultado">Resultado: </h3>
+
+
+    <button onclick="sumar()">+</button>
+    <button onclick="restar()">-</button>
+    <button onclick="dividir()">/</button>
+    <button onclick="multiplicar()">*</button>
+    
+    <script>
+        function sumar(){
+            let n1 = parseFloat(document.getElementById("numero1").value);
+             let n2 = parseFloat(document.getElementById("numero2").value);
+
+              let resultado = n1 + n2;
+              document.getElementById("resultado").textContent = "Resultado:  " + resultado ;
+            
+        }
+        function restar(){
+            let n1 = parseFloat(document.getElementById("numero1").value);
+             let n2 = parseFloat(document.getElementById("numero2").value);
+
+              let resultado = n1 - n2;
+              document.getElementById("resultado").textContent = "Resultado:  " + resultado ;
+             
+        }
+         function dividir(){
+            let n1 = parseFloat(document.getElementById("numero1").value);
+             let n2 = parseFloat(document.getElementById("numero2").value);
+
+              if(n2 === 0){
+                let resultado = n1 / n2;
+                   document.getElementById("resultado").textContent = "No se puede dividir entre 0";
+
+              }else{
+                let resultado = n1 / n2;
+               document.getElementById("resultado").textContent = "Resultado:  " + resultado ;
+              }      
+        }
+
+        function multiplicar(){
+            let n1 = parseFloat(document.getElementById("numero1").value);
+             let n2 = parseFloat(document.getElementById("numero2").value);
+
+              let resultado = n1 * n2;
+              document.getElementById("resultado").textContent = "Resultado:  " + resultado ;
+             
+        }
+
+    </script>
+</body>
+
+</html>
